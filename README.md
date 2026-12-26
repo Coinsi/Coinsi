@@ -1,8 +1,45 @@
-# 你好，我是 Coinisi 👋
+# Hi 🎉 Welcome to Coinisi's&nbsp;GitHub!
 
-我做全栈开发，也喜欢把故事拍成短片。最近在做两个 AI Agent，一个陪我剪片子，一个帮我改代码。
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome,%20visitor!;Hello%20Github%20World!&amp;font=Roboto" alt="Welcome, visitor! Hello Github World!" />
 
-## [Inspiration](https://github.com/Coinsi/inspiration) · AI 视频创作
+<div align="center">
+  <img align="right" width="388" height="280" src="https://static.miantiao.me/share/2023/wDiISS/home.svg" alt="开发者的工作台" />
+  <h1>✨Coinisi GitHub✨<br>怦然心动</h1>
+</div>
+
+<p>
+  <img src="https://img.shields.io/static/v1?label=Program&amp;message=Python&amp;color=blue" alt="Python" />
+  <img src="https://img.shields.io/static/v1?label=Program&amp;message=Java&amp;color=red" alt="Java" />
+  <img src="https://img.shields.io/static/v1?label=Program&amp;message=Rust&amp;color=orange" alt="Rust" />
+  <br>
+  <a href="https://blog.csdn.net/weixin_64054026"><img src="https://img.shields.io/static/v1?label=Blog&amp;message=CSDN&amp;color=red" alt="CSDN" /></a>
+  <a href="https://space.bilibili.com/669002132"><img src="https://img.shields.io/static/v1?label=Video&amp;message=Bilibili&amp;color=cyan" alt="Bilibili" /></a>
+  <a href="https://mp.weixin.qq.com/s/NfkT7BvdkNDLCcbmyl0AMg"><img src="https://img.shields.io/static/v1?label=Blog&amp;message=WeChat&amp;color=green" alt="微信公众号" /></a>
+</p>
+
+### 🧸 全栈工程师—Coinisi
+
+做一个有趣的全栈工程师
+
+- 👨🏻‍💻 最近在折腾 AI Agent 和全栈开发
+- 💻 喜欢把脑海里的故事拍成短片
+- 🪐 Self-hosting 爱好者
+- 🛡️ Homelab 理性玩家
+
+### 🍭 GitHub 开源项目
+
+#### 折腾的项目
+
+- 🎬 **[Inspiration](https://github.com/Coinsi/inspiration)**　AI 视频创作工作台。从一章小说开始，改编剧本、画分镜、剪成片。<br>[试剪《没有寄出的信》](https://coinisi.com/?study=train&shot=2) · [创作流程](https://github.com/Coinsi/inspiration/blob/main/docs/architecture/agent-harness/STORY_TO_FILM.md) · [MCP 与命令行](https://coinisi.com/for-agents)
+
+- 🤖 **[CodeAgent](https://github.com/Coinsi/code-agent)**　基于 Codex Rust 内核的本地编程助手，支持审查改动、运行测试和恢复会话。<br>[下载预览版](https://github.com/Coinsi/code-agent/releases/tag/v0.1.0-dev.1) · [上手示例](https://github.com/Coinsi/code-agent/blob/main/docs/quickstart.md#第一次修复和恢复) · [内核接入设计](https://github.com/Coinsi/code-agent/blob/main/docs/adr/001-engine-adapter.md)
+
+- ✍️ **[个人博客](https://www.coinisi.love/)**　用 Spring Boot 和 Vue 搭的小站。
+
+<details>
+<summary>🎞️ 看看样片和编程助手的工作台</summary>
+
+**Inspiration · [试剪 14 秒短片《没有寄出的信》](https://coinisi.com/?study=train&shot=2)**
 
 <a href="https://coinisi.com/?study=train&amp;shot=2">
   <picture>
@@ -11,27 +48,16 @@
   </picture>
 </a>
 
-**[试剪《没有寄出的信》](https://coinisi.com/?study=train&shot=2)**　把「天亮后，我在渡口等你」改成「不用来接我了」，再看最后一镜。
+把「天亮后，我在渡口等你」改成「不用来接我了」，再看最后一镜。
 
-这支 14 秒的短片只用了三张图。你也可以导入一章小说，让创作助手改编剧本、画分镜，等你看过再生成视频，最后在时间线上剪成片。
+**CodeAgent · 修复空列表的结算结果**
 
-[源码](https://github.com/Coinsi/inspiration) · [创作流程](https://github.com/Coinsi/inspiration/blob/main/docs/architecture/agent-harness/STORY_TO_FILM.md) · [MCP 与命令行](https://coinisi.com/for-agents)
-
-## [CodeAgent](https://github.com/Coinsi/code-agent) · 本地编程助手
-
-我用 OpenAI Codex 的 Rust 内核做了一款编程助手，在桌面、浏览器、终端和 VS Code 里都能用。可以接入模型服务，也可以用 llama.cpp 在本机运行模型。
-
-修 bug 时，先限定它能改的文件，确认代码差异，再运行测试。下次打开原会话就能接着做。
-
-<details>
-<summary>查看工作台 · 修复空列表的结算结果</summary>
-
-![示例项目中，工作台拦截了范围外的编辑，右侧显示 calc.py 新增的两行代码。](assets/codeagent.png)
+![工作台拦截了范围外的编辑，右侧显示 calc.py 新增的两行代码。](assets/codeagent.png)
 
 </details>
 
-[源码](https://github.com/Coinsi/code-agent) · [下载预览版](https://github.com/Coinsi/code-agent/releases/tag/v0.1.0-dev.1) · [上手示例](https://github.com/Coinsi/code-agent/blob/main/docs/quickstart.md#第一次修复和恢复) · [内核接入设计](https://github.com/Coinsi/code-agent/blob/main/docs/adr/001-engine-adapter.md)
+### 🔥 GitHub 活跃度
 
----
+![Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Coinsi&theme=nord_dark)
 
-[个人博客](https://www.coinisi.love/) · [Bilibili](https://space.bilibili.com/669002132) · [CSDN](https://blog.csdn.net/weixin_64054026) · [微信公众号](https://mp.weixin.qq.com/s/NfkT7BvdkNDLCcbmyl0AMg)
+![Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Coinsi&theme=nord_dark)
