@@ -11,10 +11,6 @@
   <img src="https://img.shields.io/static/v1?label=Program&amp;message=Python&amp;color=blue" alt="Python" />
   <img src="https://img.shields.io/static/v1?label=Program&amp;message=Java&amp;color=red" alt="Java" />
   <img src="https://img.shields.io/static/v1?label=Program&amp;message=Rust&amp;color=orange" alt="Rust" />
-  <br>
-  <a href="https://blog.csdn.net/weixin_64054026"><img src="https://img.shields.io/static/v1?label=Blog&amp;message=CSDN&amp;color=red" alt="CSDN" /></a>
-  <a href="https://space.bilibili.com/669002132"><img src="https://img.shields.io/static/v1?label=Video&amp;message=Bilibili&amp;color=cyan" alt="Bilibili" /></a>
-  <a href="https://mp.weixin.qq.com/s/NfkT7BvdkNDLCcbmyl0AMg"><img src="https://img.shields.io/static/v1?label=Blog&amp;message=WeChat&amp;color=green" alt="微信公众号" /></a>
 </p>
 
 ### 🧸 全栈工程师—Coinisi
