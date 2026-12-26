@@ -60,4 +60,4 @@
 
 ![Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Coinsi&theme=nord_dark)
 
-![Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Coinsi&theme=nord_dark)
+![Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Coinsi&layout=donut&theme=nord&langs_count=8)
