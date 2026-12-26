@@ -1,72 +1,37 @@
-# Hi 🎉 Welcome to Coinisi's Github !
+# 你好，我是 Coinisi 👋
 
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome,%20visitor!;Hello%20Github%20World!&font=Roboto" />
+我做全栈开发，也喜欢把故事拍成短片。最近在做两个 AI Agent，一个陪我剪片子，一个帮我改代码。
 
+## [Inspiration](https://github.com/Coinsi/inspiration) · AI 视频创作
 
+<a href="https://coinisi.com/?study=train&amp;shot=2">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/letter-mobile.webp">
+    <img src="assets/letter.webp" width="100%" alt="《没有寄出的信》的三个镜头。她走过书店，坐上夜车，清晨独自站在渡口。点击试剪。">
+  </picture>
+</a>
 
-<div align="center">
-    <img align="right" width="512" height="256" src="https://static.miantiao.me/share/2023/wDiISS/home.svg">
-    <h1>✨Coinisi Github✨<br>怦然心动</h1> 
-</div>
+**[试剪《没有寄出的信》](https://coinisi.com/?study=train&shot=2)**　把「天亮后，我在渡口等你」改成「不用来接我了」，再看最后一镜。
 
+这支 14 秒的短片只用了三张图。你也可以导入一章小说，让创作助手改编剧本、画分镜，等你看过再生成视频，最后在时间线上剪成片。
 
+[源码](https://github.com/Coinsi/inspiration) · [创作流程](https://github.com/Coinsi/inspiration/blob/main/docs/architecture/agent-harness/STORY_TO_FILM.md) · [MCP 与命令行](https://coinisi.com/for-agents)
 
+## [CodeAgent](https://github.com/Coinsi/code-agent) · 本地编程助手
 
+我用 OpenAI Codex 的 Rust 内核做了一款编程助手，在桌面、浏览器、终端和 VS Code 里都能用。可以接入模型服务，也可以用 llama.cpp 在本机运行模型。
 
+修 bug 时，先限定它能改的文件，确认代码差异，再运行测试。下次打开原会话就能接着做。
 
+<details>
+<summary>查看工作台 · 修复空列表的结算结果</summary>
 
+![示例项目中，工作台拦截了范围外的编辑，右侧显示 calc.py 新增的两行代码。](assets/codeagent.png)
 
-<p>
-<img src="https://img.shields.io/static/v1?label=Program&message=Python&color=blue"/>
-<img src="https://img.shields.io/static/v1?label=Program&message=Java&color=red"/>
-<a href="https://blog.csdn.net/weixin_64054026"><img src="https://img.shields.io/static/v1?label=Blog&message=CSDN&color=red"/></a>
-<a href="https://space.bilibili.com/669002132"><img src="https://img.shields.io/static/v1?label=Video&message=Bilibili&color=cyan"/></a>
-<a href="https://mp.weixin.qq.com/s/NfkT7BvdkNDLCcbmyl0AMg
-"><img src="https://img.shields.io/static/v1?label=Blog&message=WeChat&color=green"/></a>
-</p>
+</details>
 
+[源码](https://github.com/Coinsi/code-agent) · [下载预览版](https://github.com/Coinsi/code-agent/releases/tag/v0.1.0-dev.1) · [上手示例](https://github.com/Coinsi/code-agent/blob/main/docs/quickstart.md#第一次修复和恢复) · [内核接入设计](https://github.com/Coinsi/code-agent/blob/main/docs/adr/001-engine-adapter.md)
 
+---
 
-
-
-
-
-### 🧸 全栈工程师—Coinisi
-
-
-
-做一个有趣的全栈工程师
-
-- 👨🏻‍💻 专注于全栈开发的 Web 开发工程师
-- 💻 毕业于计算机专业的业余选手
-- 🪐 Self-hosting 爱好者
-- 🛡️ Homelab 理性玩家
-
-<br>
-
-### 🍭 GitHub 开源项目
-
-
-
-#### 折腾的项目
-
-
-
-- [个人博客](https://www.coinisi.love/) 关于SpringBoot+Vue的个人博客
-- [Github.io](https://coinsi.github.io/) 关于Github.io的研究
-- [数据库作业](https://github.com/Coinsi/Coinisi-Database) 做一个关于皮肤的管理系统
-- [物理学研究](https://github.com/Coinsi/Coinisi-Physics) 关于物理学的一些资料
-- [基于Yolov8的疲劳驾驶系统](https://github.com/Coinsi/Yolov5-deepsort-driverDistracted-driving-behavior-detection) 利用Python+Yolov8实现疲劳驾驶
-- [抖音短视频网站](https://github.com/Coinsi/Yolov5-deepsort-driverDistracted-driving-behavior-detection) 关于抖音短视频网站的实现
-
-
-
-### 🔥 GitHub 活跃度
-
-
-
-
-
-![Profile](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Coinsi&theme=nord_dark)
-
-![Language](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Coinsi&theme=nord_dark)
+[个人博客](https://www.coinisi.love/) · [Bilibili](https://space.bilibili.com/669002132) · [CSDN](https://blog.csdn.net/weixin_64054026) · [微信公众号](https://mp.weixin.qq.com/s/NfkT7BvdkNDLCcbmyl0AMg)
